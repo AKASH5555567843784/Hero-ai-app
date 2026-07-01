@@ -1,0 +1,6 @@
+{
+  "name": "Hero AI",
+  "description": "Your powerful personal AI assistant, powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
